@@ -1,0 +1,1359 @@
+date,emp_no,dept,gender,position,shift,leave,diagnosis
+2026-04-01,EMP-862500,Warehouse,Female,Shift Supervisor,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-01,EMP-784853,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-692170,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-932515,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-01,EMP-268936,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-01,EMP-968053,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-951522,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-655199,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-524986,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-278138,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-464828,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-437324,Warehouse,Female,Operations Manager,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-657573,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-430700,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-118823,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-674271,Packaging,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-01,EMP-116264,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-604084,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-455149,Warehouse,Female,Operations Manager,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-973222,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-527385,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-134651,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-280039,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-01,EMP-288787,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-872836,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-898606,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-733947,Packaging,Female,Operations Manager,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-01,EMP-901390,Maintenance,Female,Shift Supervisor,Night Shift,Sick Leave,Gastroenteritis
+2026-04-01,EMP-596759,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-01,EMP-623120,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-364071,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-467485,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-642623,Quality_Control,Female,Shift Supervisor,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-820369,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-996613,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-01,EMP-830597,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-01,EMP-402092,Assembly_Line_B,Female,Line Lead,Swing Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-294829,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-01,EMP-339253,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-01,EMP-636825,Logistics,Female,Operations Manager,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-785373,Assembly_Line_B,Female,Line Lead,Swing Shift,Sick Leave,Viral Fever
+2026-04-01,EMP-985926,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-01,EMP-853716,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-01,EMP-280794,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-01,EMP-614081,Packaging,Male,Line Lead,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-01,EMP-523244,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-01,EMP-990471,Warehouse,Male,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-01,EMP-163158,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-01,EMP-882874,Packaging,Female,Shift Supervisor,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-01,EMP-245283,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-964075,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-798928,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-531134,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-02,EMP-179496,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-585164,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-708826,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-178048,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-476813,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-978538,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-02,EMP-663833,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-633099,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-824504,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-519746,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-662959,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-450215,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-02,EMP-382191,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-02,EMP-152881,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-238270,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-635305,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-199213,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-786063,Assembly_Line_A,Female,Line Lead,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-02,EMP-645204,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-718091,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-970180,Maintenance,Male,Line Lead,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-958068,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-02,EMP-596406,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-02,EMP-638345,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-02,EMP-314538,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-898264,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-606796,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-617630,Assembly_Line_A,Female,Line Lead,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-551962,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-02,EMP-780938,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-02,EMP-985949,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-02,EMP-986344,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-317367,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-02,EMP-528296,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-02,EMP-784729,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-142847,R&D,Female,Line Lead,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-02,EMP-274432,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-02,EMP-580776,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-02,EMP-507066,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-02,EMP-731526,Logistics,Female,Shift Supervisor,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-02,EMP-479678,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-03,EMP-918446,Warehouse,Male,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-188972,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-03,EMP-555687,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-03,EMP-158142,Warehouse,Female,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-486790,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-03,EMP-773732,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-03,EMP-866872,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-03,EMP-823575,Warehouse,Female,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-03,EMP-883581,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-03,EMP-851691,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-156095,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-656175,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-03,EMP-450742,Warehouse,Female,Line Lead,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-03,EMP-285453,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-425827,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-03,EMP-391120,Assembly_Line_B,Male,Shift Supervisor,Morning Shift,Sick Leave,Viral Fever
+2026-04-03,EMP-566125,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-03,EMP-476085,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-03,EMP-632294,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-03,EMP-761432,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-466903,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-03,EMP-581906,Quality_Control,Female,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-933112,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-03,EMP-980761,Logistics,Female,Shift Supervisor,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-03,EMP-997023,Packaging,Male,Shift Supervisor,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-931057,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-487732,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-03,EMP-508265,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-03,EMP-815034,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-03,EMP-637126,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-687615,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-03,EMP-256463,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-03,EMP-966186,Quality_Control,Male,Shift Supervisor,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-03,EMP-880209,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-03,EMP-588591,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-03,EMP-957380,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-03,EMP-181732,Packaging,Female,Line Lead,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-04,EMP-198624,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-438031,Maintenance,Male,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-295299,Warehouse,Female,Line Lead,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-04,EMP-236143,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-04,EMP-274096,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-637473,Assembly_Line_A,Male,Line Lead,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-04,EMP-745661,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-04,EMP-898591,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-04,EMP-566826,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-269910,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-458674,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-04,EMP-349225,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-04,EMP-559808,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-04,EMP-538517,Assembly_Line_A,Female,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-04,EMP-234577,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-04,EMP-618952,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-04,EMP-192994,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-254299,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-847420,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-614169,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-04,EMP-743903,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-04,EMP-763209,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-875262,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-04,EMP-106624,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-04,EMP-397163,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-04,EMP-511015,Logistics,Female,Line Lead,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-519452,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-482889,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-332401,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-04,EMP-746642,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-992691,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-581414,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-04,EMP-550504,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-703600,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-100733,Quality_Control,Female,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-04,EMP-298110,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-04,EMP-195911,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-591746,R&D,Female,Operations Manager,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-533004,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-04,EMP-258084,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-04,EMP-414582,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-04,EMP-142368,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-04,EMP-532665,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-04,EMP-116864,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-796163,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-04,EMP-625303,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-04,EMP-832491,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-05,EMP-142578,Assembly_Line_A,Female,Operations Manager,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-05,EMP-523995,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-05,EMP-240140,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-120966,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-05,EMP-475124,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-139438,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-195751,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-161781,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-881386,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-05,EMP-151149,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-783818,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-113070,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-285943,Maintenance,Male,Line Lead,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-05,EMP-611070,R&D,Female,Operations Manager,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-543209,Maintenance,Female,Shift Supervisor,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-500607,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-692430,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-762430,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-969391,R&D,Female,Line Lead,Night Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-292502,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-611841,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-05,EMP-549240,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-350029,Quality_Control,Female,Line Lead,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-05,EMP-251863,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-05,EMP-825966,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-794136,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-488113,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-797030,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-701587,Packaging,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-667601,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-595967,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-785813,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-799530,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-102194,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-05,EMP-498063,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-331054,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-05,EMP-507753,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-05,EMP-696358,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-657729,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-05,EMP-877952,Maintenance,Female,Line Lead,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-05,EMP-673613,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-224155,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-340064,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-05,EMP-686430,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-05,EMP-659711,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-366815,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-844943,Assembly_Line_B,Male,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-461856,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-329004,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-05,EMP-387723,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-05,EMP-466154,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-05,EMP-601132,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-05,EMP-761452,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-06,EMP-587310,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-06,EMP-140285,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-170318,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-355235,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-06,EMP-949220,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-06,EMP-698086,Logistics,Male,Line Lead,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-06,EMP-663369,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-434839,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-963801,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-06,EMP-712936,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-530842,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-06,EMP-738930,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-06,EMP-539525,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-06,EMP-401975,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-393186,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-06,EMP-488663,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-818119,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-06,EMP-405719,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-862066,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-06,EMP-251048,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-06,EMP-193792,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-06,EMP-265680,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-06,EMP-419291,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-919101,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-06,EMP-321800,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-631913,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-06,EMP-823926,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-555872,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-06,EMP-162066,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-06,EMP-231638,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-387323,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-06,EMP-256730,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-06,EMP-387367,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-06,EMP-949817,Logistics,Female,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-06,EMP-734623,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-06,EMP-479590,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-06,EMP-208385,Maintenance,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-07,EMP-765802,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-664524,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-569823,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-07,EMP-799365,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-07,EMP-843616,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-07,EMP-998644,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-842892,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-07,EMP-201931,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-07,EMP-171925,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-07,EMP-154562,Maintenance,Male,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-289072,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-578228,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-132248,Warehouse,Female,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-07,EMP-708998,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-07,EMP-638528,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-07,EMP-583526,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-07,EMP-677169,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-07,EMP-590223,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-07,EMP-681614,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-07,EMP-688161,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-07,EMP-286122,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-150474,Logistics,Male,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-784109,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-07,EMP-514692,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-07,EMP-751389,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-389025,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-07,EMP-678134,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-07,EMP-310477,Quality_Control,Female,Shift Supervisor,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-07,EMP-399402,Packaging,Female,Line Lead,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-07,EMP-930402,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-723554,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-07,EMP-525843,Assembly_Line_A,Female,Line Lead,Night Shift,Sick Leave,Gastroenteritis
+2026-04-07,EMP-684009,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-07,EMP-224673,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-07,EMP-686205,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-872583,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-08,EMP-774328,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-08,EMP-260325,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-08,EMP-184985,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-152878,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-586337,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-106527,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-08,EMP-547647,R&D,Male,Line Lead,Night Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-959706,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-831550,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-381116,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-853697,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-685138,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-08,EMP-209423,Assembly_Line_A,Male,Shift Supervisor,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-545138,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-08,EMP-288505,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-974863,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-438351,Quality_Control,Female,Line Lead,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-08,EMP-488231,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-697544,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-305124,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-08,EMP-156789,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-08,EMP-190286,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-08,EMP-380819,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-647402,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-08,EMP-707534,Maintenance,Male,Shift Supervisor,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-08,EMP-580415,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-08,EMP-444492,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-723280,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-381926,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-185421,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-08,EMP-755077,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-08,EMP-159029,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-08,EMP-458656,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-08,EMP-162486,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-08,EMP-768271,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-08,EMP-588327,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-545903,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-08,EMP-791864,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-08,EMP-754319,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-08,EMP-301284,Maintenance,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-164331,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-606065,Warehouse,Female,Line Lead,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-09,EMP-501209,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-733405,Logistics,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-890564,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-817910,Assembly_Line_B,Female,Shift Supervisor,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-09,EMP-810024,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-09,EMP-818875,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-09,EMP-394810,Logistics,Male,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-09,EMP-445291,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-09,EMP-280834,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-601196,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-09,EMP-979571,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-550993,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-09,EMP-625346,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-09,EMP-162183,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-09,EMP-909983,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-09,EMP-147088,Maintenance,Female,Line Lead,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-528006,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-124658,Maintenance,Female,Line Lead,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-293047,Logistics,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-09,EMP-435952,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-377656,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-09,EMP-560895,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-09,EMP-338266,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-221431,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-164008,Assembly_Line_A,Male,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-09,EMP-179547,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-389576,R&D,Female,Line Lead,Night Shift,Sick Leave,Gastroenteritis
+2026-04-09,EMP-967716,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-09,EMP-621389,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-880737,Quality_Control,Female,Shift Supervisor,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-400139,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-09,EMP-580237,Quality_Control,Male,Line Lead,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-09,EMP-334818,Maintenance,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-09,EMP-926283,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-550673,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-260743,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-09,EMP-795861,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-09,EMP-740721,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-09,EMP-247747,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-09,EMP-149480,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-448136,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-09,EMP-123366,R&D,Female,Line Lead,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-09,EMP-961384,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-858636,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-602311,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-10,EMP-905313,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-10,EMP-377075,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-10,EMP-295242,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-10,EMP-889719,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-10,EMP-712847,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-616921,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-10,EMP-392657,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-10,EMP-638136,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-10,EMP-914418,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-480474,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-10,EMP-823058,Maintenance,Male,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-10,EMP-913211,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-126074,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-342957,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-10,EMP-597737,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-10,EMP-930990,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-439527,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-10,EMP-516667,R&D,Female,Line Lead,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-10,EMP-336127,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-10,EMP-981865,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-10,EMP-216287,Packaging,Female,Shift Supervisor,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-10,EMP-586980,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-989860,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-10,EMP-574404,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-189747,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-10,EMP-553115,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-10,EMP-380508,R&D,Male,Line Lead,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-10,EMP-731142,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-922404,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-10,EMP-483737,Assembly_Line_A,Male,Line Lead,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-10,EMP-591140,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-10,EMP-258196,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-582756,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-826895,Packaging,Male,Operations Manager,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-338291,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-10,EMP-188144,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-10,EMP-236377,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-10,EMP-622701,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-10,EMP-572538,Assembly_Line_A,Female,Operations Manager,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-10,EMP-364601,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-647449,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-203265,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-10,EMP-989478,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-277444,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-370592,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-432294,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-11,EMP-712751,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-205571,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-363422,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-692058,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-426792,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-11,EMP-737978,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-713125,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-11,EMP-149500,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-112425,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-991617,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-392768,Assembly_Line_A,Male,Shift Supervisor,Swing Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-799893,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-193279,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-11,EMP-441205,Quality_Control,Male,Line Lead,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-908039,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-517415,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-495705,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-11,EMP-719166,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-11,EMP-635536,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-919521,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-509569,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-676216,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-11,EMP-406432,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-11,EMP-421807,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-11,EMP-735475,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-184749,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-227603,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-806364,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-467784,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-11,EMP-393266,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-11,EMP-922351,R&D,Female,Shift Supervisor,Swing Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-512399,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-11,EMP-425510,Logistics,Female,Line Lead,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-11,EMP-408120,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-864422,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-173756,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-228119,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-414659,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-534307,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-11,EMP-684471,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-11,EMP-318258,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-206787,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-509879,Maintenance,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-11,EMP-934122,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-11,EMP-992325,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-11,EMP-823006,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-141942,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-243943,Warehouse,Female,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-11,EMP-611302,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-11,EMP-152693,Warehouse,Female,Line Lead,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-12,EMP-432546,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-749392,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-819910,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-12,EMP-481132,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-499180,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-12,EMP-449745,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-12,EMP-462795,R&D,Female,Line Lead,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-454967,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-961124,Warehouse,Male,Line Lead,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-694607,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-938692,Maintenance,Male,Line Lead,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-12,EMP-692049,R&D,Male,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-578050,Assembly_Line_A,Female,Shift Supervisor,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-12,EMP-461041,Assembly_Line_A,Male,Line Lead,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-12,EMP-445206,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-841479,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-12,EMP-721808,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-12,EMP-627449,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-505680,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-241979,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-12,EMP-963577,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-206557,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-296489,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-12,EMP-154876,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-12,EMP-305087,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-431901,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-912464,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-204611,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-620292,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-12,EMP-696862,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-997445,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-627940,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-586424,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-484824,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-996985,Assembly_Line_A,Female,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-487581,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-555578,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-212587,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-812670,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-484785,Logistics,Female,Line Lead,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-980450,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-12,EMP-294392,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-138956,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-12,EMP-604262,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-12,EMP-266348,Packaging,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-12,EMP-700671,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-685890,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-12,EMP-377756,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-954565,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-12,EMP-876732,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-12,EMP-539014,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-857327,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-12,EMP-812151,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-12,EMP-385553,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-12,EMP-751294,Assembly_Line_B,Male,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-141392,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-191780,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-246406,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-110157,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-13,EMP-464779,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-13,EMP-432046,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-659571,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-287300,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-630049,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-13,EMP-204784,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-13,EMP-925115,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-13,EMP-420966,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-998786,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-13,EMP-108051,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-235381,Assembly_Line_B,Female,Line Lead,Night Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-478346,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-13,EMP-862450,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-855453,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-895715,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-366421,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-891789,Quality_Control,Female,Line Lead,Night Shift,Sick Leave,Gastroenteritis
+2026-04-13,EMP-843350,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-985960,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-298603,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-13,EMP-484173,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-319644,Quality_Control,Female,Line Lead,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-936596,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-673138,Logistics,Female,Shift Supervisor,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-175918,R&D,Female,Operations Manager,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-865499,Packaging,Male,Line Lead,Night Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-350517,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-552571,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-383854,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-780505,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-13,EMP-112474,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-13,EMP-857985,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-13,EMP-745410,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-959602,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-797669,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-287900,Quality_Control,Female,Line Lead,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-534870,Warehouse,Female,Line Lead,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-888051,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-13,EMP-771396,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-208874,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-902871,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-13,EMP-502481,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-976982,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-13,EMP-234341,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-376897,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-13,EMP-237159,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-275879,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-482968,Assembly_Line_B,Male,Line Lead,Night Shift,Sick Leave,Gastroenteritis
+2026-04-13,EMP-408423,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-13,EMP-712910,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-13,EMP-609915,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-13,EMP-586405,Packaging,Male,Operations Manager,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-13,EMP-540613,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-590812,Assembly_Line_A,Female,Shift Supervisor,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-14,EMP-912221,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-245998,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-904261,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-14,EMP-529478,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-14,EMP-166919,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-289259,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-14,EMP-779724,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-716029,Quality_Control,Male,Operations Manager,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-14,EMP-821424,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-14,EMP-317171,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-14,EMP-258354,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-113575,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-269691,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-328636,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-14,EMP-240746,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-14,EMP-891832,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-14,EMP-105187,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-14,EMP-897250,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-649208,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-606482,Logistics,Female,Shift Supervisor,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-14,EMP-539479,Logistics,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-14,EMP-964453,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-652873,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-456437,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-14,EMP-631239,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-824083,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-334710,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-14,EMP-109905,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-14,EMP-363753,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-452674,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-14,EMP-290069,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-656382,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-789163,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-378206,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-14,EMP-788535,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-396167,Assembly_Line_A,Male,Line Lead,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-14,EMP-685356,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-700473,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-303050,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-469390,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-14,EMP-410194,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-156387,Maintenance,Male,Shift Supervisor,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-220710,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-14,EMP-557114,Logistics,Female,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-14,EMP-812104,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-344788,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-14,EMP-215198,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-14,EMP-803470,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-689246,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-581437,Assembly_Line_B,Female,Shift Supervisor,Night Shift,Sick Leave,Viral Fever
+2026-04-14,EMP-431746,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-14,EMP-139971,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-569547,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-753410,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-829269,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-15,EMP-172444,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-15,EMP-761420,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-15,EMP-638787,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-15,EMP-969678,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-731087,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-440554,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-15,EMP-481655,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-15,EMP-392515,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-15,EMP-343521,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-15,EMP-860611,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-15,EMP-574967,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-806213,Quality_Control,Male,Line Lead,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-15,EMP-325037,Assembly_Line_B,Female,Shift Supervisor,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-318809,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-15,EMP-888868,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-15,EMP-895370,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-15,EMP-565616,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-15,EMP-942239,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-15,EMP-839463,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-615055,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-15,EMP-172260,Maintenance,Female,Line Lead,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-15,EMP-572505,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-959086,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-228303,Maintenance,Female,Shift Supervisor,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-15,EMP-524244,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-15,EMP-737341,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-15,EMP-864528,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-15,EMP-977796,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-15,EMP-409765,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-15,EMP-184538,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-16,EMP-387707,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-428216,R&D,Female,Line Lead,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-120701,Assembly_Line_B,Female,Line Lead,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-381749,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-779444,Packaging,Male,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-16,EMP-521635,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-573048,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-807702,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-16,EMP-949735,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-939422,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-546882,Quality_Control,Male,Operations Manager,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-650729,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-989815,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-130898,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-123771,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-640284,Packaging,Male,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-513858,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-611117,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-277458,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-911826,R&D,Female,Operations Manager,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-841608,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-451226,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-16,EMP-214009,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-16,EMP-881049,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-125702,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-747669,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-213997,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-16,EMP-832429,Maintenance,Female,Shift Supervisor,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-942883,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-441710,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-899255,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-16,EMP-506931,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-400580,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-16,EMP-203250,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-776167,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-793149,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-905528,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-16,EMP-848590,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-108845,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-328455,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-450683,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-107982,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-920879,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-362254,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-418313,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-16,EMP-401797,R&D,Female,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-874783,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-925027,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-936184,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-809409,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-16,EMP-398357,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-773424,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-963085,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-16,EMP-282262,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-434032,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-16,EMP-878924,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-296396,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-16,EMP-930804,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-16,EMP-474164,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-16,EMP-606752,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-338318,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-17,EMP-243489,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-17,EMP-936478,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-17,EMP-468300,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-443410,Maintenance,Male,Line Lead,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-103398,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-643172,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-285336,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-17,EMP-388881,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-717267,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-478041,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-761301,Assembly_Line_B,Female,Line Lead,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-147028,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-17,EMP-844331,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-17,EMP-973118,Assembly_Line_A,Female,Line Lead,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-847796,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-348665,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-413039,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-157539,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-584283,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-284556,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-844452,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-165999,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-17,EMP-277263,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-684346,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-120585,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-783244,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-868523,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-17,EMP-651940,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-786134,Packaging,Female,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-954258,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-541685,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-591509,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-156283,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-513101,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-17,EMP-829840,Quality_Control,Female,Operations Manager,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-17,EMP-882316,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-17,EMP-493067,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-17,EMP-157857,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-791208,Maintenance,Female,Shift Supervisor,Night Shift,Sick Leave,Viral Fever
+2026-04-17,EMP-543475,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-17,EMP-499906,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-17,EMP-924361,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-284856,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-243387,Packaging,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-18,EMP-796599,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-166867,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-119719,Logistics,Female,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-18,EMP-485295,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-558292,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-18,EMP-756268,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-438311,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-958670,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-196451,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-18,EMP-683032,Assembly_Line_A,Female,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-18,EMP-618741,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-913171,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-620249,Assembly_Line_B,Female,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-666595,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-704399,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-462411,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-739906,R&D,Female,Line Lead,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-18,EMP-991705,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-535476,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-18,EMP-181387,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-149122,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-648000,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-178969,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-442042,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-624793,Quality_Control,Female,Shift Supervisor,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-166613,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-320137,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-293747,Warehouse,Male,Shift Supervisor,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-811751,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-137155,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-18,EMP-778004,Assembly_Line_B,Male,Line Lead,Swing Shift,Sick Leave,Viral Fever
+2026-04-18,EMP-245155,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-163264,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-186976,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-438447,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-265395,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-18,EMP-445082,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-273530,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-728245,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-18,EMP-499875,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-19,EMP-782036,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-414500,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-617406,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-286626,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-829301,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-19,EMP-602393,Packaging,Female,Shift Supervisor,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-19,EMP-136880,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-19,EMP-815910,Maintenance,Female,Shift Supervisor,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-19,EMP-157574,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-729111,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-980997,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-19,EMP-374216,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-806391,Maintenance,Female,Shift Supervisor,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-357025,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-19,EMP-184135,Assembly_Line_B,Female,Line Lead,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-19,EMP-482629,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-733405,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-19,EMP-229736,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-447036,Maintenance,Male,Line Lead,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-541104,Maintenance,Female,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-491043,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-114414,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-19,EMP-344878,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-19,EMP-566222,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-715914,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-490763,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-19,EMP-395979,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-451521,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-19,EMP-545214,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-887582,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-898186,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-391140,R&D,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-883372,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-769777,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-520130,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-554849,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-115342,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-19,EMP-926656,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-19,EMP-479028,Quality_Control,Male,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-250243,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-530098,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-600524,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-819966,Logistics,Female,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-769058,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-19,EMP-420002,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-19,EMP-182443,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-533605,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-19,EMP-289038,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-124034,Assembly_Line_A,Male,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-339924,Assembly_Line_B,Female,Line Lead,Night Shift,Sick Leave,Gastroenteritis
+2026-04-19,EMP-400360,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-19,EMP-498024,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-825774,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-660465,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-19,EMP-397580,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-19,EMP-559033,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-19,EMP-466811,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-145922,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-465770,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-20,EMP-890790,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-20,EMP-791205,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-20,EMP-897032,Logistics,Female,Operations Manager,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-20,EMP-600916,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-20,EMP-395550,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-20,EMP-104450,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-643271,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-20,EMP-510773,Packaging,Female,Line Lead,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-20,EMP-382540,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-20,EMP-651764,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-451635,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-20,EMP-100275,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-20,EMP-873402,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-20,EMP-772650,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-20,EMP-844805,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-926829,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-817023,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-20,EMP-793818,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-819328,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-101318,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-669433,Assembly_Line_B,Female,Line Lead,Night Shift,Sick Leave,Viral Fever
+2026-04-20,EMP-616782,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-20,EMP-950810,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-530744,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-20,EMP-619792,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-158657,Assembly_Line_A,Female,Line Lead,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-272637,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-741895,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-20,EMP-650054,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-654714,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-20,EMP-441332,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-20,EMP-262664,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-20,EMP-894612,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-532625,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-20,EMP-757224,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-20,EMP-517357,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-20,EMP-241026,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-20,EMP-473615,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-783184,Warehouse,Female,Line Lead,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-476700,Warehouse,Male,Shift Supervisor,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-20,EMP-194034,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-379833,Warehouse,Female,Line Lead,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-20,EMP-427579,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-967764,Maintenance,Female,Line Lead,Night Shift,Sick Leave,Viral Fever
+2026-04-20,EMP-936357,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-20,EMP-928179,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-20,EMP-995326,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-20,EMP-225551,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-21,EMP-677329,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-735785,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-740233,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-925971,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-21,EMP-168132,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-159548,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-21,EMP-610836,Warehouse,Male,Line Lead,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-21,EMP-653229,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-21,EMP-838127,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-845907,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-522576,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-882451,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-160474,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-21,EMP-100166,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-262902,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-858916,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-485640,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-395448,Quality_Control,Female,Shift Supervisor,Swing Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-793763,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-396185,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-663620,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-275546,Maintenance,Female,Shift Supervisor,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-21,EMP-892149,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-21,EMP-161079,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-21,EMP-456134,Assembly_Line_B,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-21,EMP-981401,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-680804,Quality_Control,Female,Operations Manager,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-822369,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-21,EMP-812069,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-21,EMP-645040,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-961177,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-923949,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-264504,Logistics,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-172658,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-21,EMP-927547,Warehouse,Female,Shift Supervisor,Morning Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-912279,Assembly_Line_B,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-234762,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-21,EMP-589241,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-694071,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-870942,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-748091,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-21,EMP-176932,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-962948,Assembly_Line_A,Female,Line Lead,Swing Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-294813,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-665172,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-310194,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-621641,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-21,EMP-625134,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-320701,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-21,EMP-691213,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-439947,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-185235,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-21,EMP-855822,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-21,EMP-568017,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-21,EMP-400882,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-22,EMP-845776,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-22,EMP-405030,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-444324,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-541319,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-481167,Logistics,Female,Shift Supervisor,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-269451,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-750826,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-22,EMP-448135,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-22,EMP-971492,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-22,EMP-549863,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-22,EMP-124462,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-954424,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-697295,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-570879,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-946902,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-22,EMP-606933,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-22,EMP-472949,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-22,EMP-697692,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-295834,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-980016,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-168643,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-22,EMP-629079,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-22,EMP-411968,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-592602,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-897565,R&D,Female,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-22,EMP-678561,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-22,EMP-848127,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-22,EMP-730543,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-289678,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-22,EMP-941963,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-837627,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-782252,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-974594,Maintenance,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-22,EMP-854066,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-203073,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-127062,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-22,EMP-270259,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-22,EMP-578087,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-996915,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-22,EMP-792508,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-22,EMP-752954,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-22,EMP-222310,Maintenance,Male,Shift Supervisor,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-22,EMP-155222,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-22,EMP-265669,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-22,EMP-291026,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-22,EMP-802032,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-22,EMP-671642,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-23,EMP-154028,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-23,EMP-452926,Maintenance,Female,Line Lead,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-23,EMP-325867,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-23,EMP-707910,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-455248,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-23,EMP-678433,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-540842,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-118859,Warehouse,Female,Line Lead,Night Shift,Sick Leave,Gastroenteritis
+2026-04-23,EMP-561006,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-983357,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-872718,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-23,EMP-898147,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-23,EMP-439227,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-23,EMP-747609,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-23,EMP-934815,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-23,EMP-474542,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-308253,Packaging,Female,Line Lead,Night Shift,Sick Leave,Typhoid Fever
+2026-04-23,EMP-381714,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-23,EMP-213333,Assembly_Line_A,Female,Shift Supervisor,Morning Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-442358,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-738757,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-23,EMP-856565,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-929366,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-781530,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-23,EMP-264303,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-823008,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-23,EMP-243978,Assembly_Line_B,Male,Shift Supervisor,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-23,EMP-378653,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-23,EMP-765321,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-268384,Packaging,Female,Line Lead,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-699916,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-549097,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-23,EMP-240508,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-23,EMP-509259,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-831412,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-23,EMP-885156,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-801087,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-23,EMP-423877,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-23,EMP-159700,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-23,EMP-528135,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-603180,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-23,EMP-881755,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-259019,Maintenance,Female,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-23,EMP-951024,Maintenance,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-23,EMP-221753,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-23,EMP-427148,Maintenance,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-24,EMP-998391,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-24,EMP-245384,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-24,EMP-143537,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-24,EMP-189741,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-801893,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-24,EMP-370011,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-24,EMP-321392,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-636834,R&D,Male,Shift Supervisor,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-832787,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-921243,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-744724,Packaging,Female,Line Lead,Swing Shift,Sick Leave,Viral Fever
+2026-04-24,EMP-565141,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-24,EMP-380617,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-24,EMP-887364,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-24,EMP-303116,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-24,EMP-553532,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-24,EMP-387888,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-502908,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-24,EMP-783961,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-767470,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-911140,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-142651,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-756070,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-24,EMP-681217,R&D,Female,Operations Manager,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-202190,Maintenance,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-140795,Logistics,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-24,EMP-740256,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-24,EMP-502441,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-24,EMP-614424,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-807656,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-24,EMP-763263,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-24,EMP-459411,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-318951,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-25,EMP-559605,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-25,EMP-712613,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-389723,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-513643,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-25,EMP-251053,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-143451,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-757003,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-511316,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-481537,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-999083,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-239567,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-25,EMP-825013,Packaging,Male,Line Lead,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-25,EMP-128242,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-967564,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-576154,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-800273,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-25,EMP-492396,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-25,EMP-267942,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-769603,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-25,EMP-973122,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-824291,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-614481,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-637062,Maintenance,Male,Operations Manager,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-881411,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-25,EMP-678319,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-25,EMP-538023,Assembly_Line_B,Female,Line Lead,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-255858,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-167465,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-374108,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-705151,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-25,EMP-236523,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-377685,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-903573,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-863450,R&D,Male,Line Lead,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-782892,Maintenance,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-922936,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-503148,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-25,EMP-281098,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-357861,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-25,EMP-630152,Logistics,Female,Shift Supervisor,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-466959,Assembly_Line_A,Male,Shift Supervisor,Night Shift,Sick Leave,Gastroenteritis
+2026-04-25,EMP-794246,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-670420,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-803028,Quality_Control,Female,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-350697,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-608074,Quality_Control,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-25,EMP-695910,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-239911,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-25,EMP-735476,Logistics,Male,Shift Supervisor,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-328188,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-25,EMP-429957,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-25,EMP-923662,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-702385,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-676556,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-721244,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-626908,Assembly_Line_A,Female,Operations Manager,Night Shift,Sick Leave,Gastroenteritis
+2026-04-26,EMP-714854,R&D,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-929786,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-391790,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-808572,R&D,Female,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-969887,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-758721,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-242519,Maintenance,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-696423,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-26,EMP-988882,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-533897,Quality_Control,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-605568,Packaging,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-26,EMP-959206,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-846961,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-709391,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-632449,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Typhoid Fever
+2026-04-26,EMP-801211,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-930552,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-720444,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-463175,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-301988,Warehouse,Female,Shift Supervisor,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-900879,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-26,EMP-521359,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-131242,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-26,EMP-550816,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-909264,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-26,EMP-307828,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-107676,Maintenance,Male,Line Lead,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-26,EMP-406592,Logistics,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-332364,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-26,EMP-791974,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-832619,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-741639,Assembly_Line_B,Male,Shift Supervisor,Morning Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-894321,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-26,EMP-279564,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-811447,Warehouse,Female,Line Lead,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-26,EMP-121334,Logistics,Female,Line Lead,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-516619,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-444335,Warehouse,Female,Shift Supervisor,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-26,EMP-154562,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-981017,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-114809,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-26,EMP-554865,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-26,EMP-443443,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-26,EMP-714879,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-26,EMP-682124,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-26,EMP-437904,Assembly_Line_B,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-26,EMP-797263,Logistics,Female,Line Lead,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-749704,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-197982,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-331109,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-612101,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-27,EMP-555038,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-428838,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-502471,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-27,EMP-280924,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-876378,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-370311,Assembly_Line_B,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-431405,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-27,EMP-286896,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-958438,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-27,EMP-999040,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-171830,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-27,EMP-884561,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-832495,Logistics,Male,Shift Supervisor,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-208004,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-546249,Assembly_Line_A,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-851994,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-27,EMP-886799,Packaging,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-570305,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-251967,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-27,EMP-117930,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-250985,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-27,EMP-726865,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-885175,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-27,EMP-628964,R&D,Male,Operations Manager,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-630138,Assembly_Line_B,Male,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-27,EMP-178332,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-483335,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-830486,Warehouse,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-27,EMP-220605,Assembly_Line_B,Male,Line Lead,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-921168,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-27,EMP-970001,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-334995,Logistics,Female,Line Lead,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-401541,Quality_Control,Female,Line Lead,Exempt/Salaried,Sick Leave,Migraine / Vertigo
+2026-04-27,EMP-324981,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-273846,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-512407,Packaging,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-214874,Quality_Control,Female,Line Lead,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-824664,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-27,EMP-862368,Logistics,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-249090,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-27,EMP-360317,Assembly_Line_B,Male,Line Lead,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-27,EMP-570692,Logistics,Female,Line Lead,Morning Shift,Sick Leave,Viral Fever
+2026-04-27,EMP-271285,Logistics,Female,Line Lead,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-27,EMP-907188,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-27,EMP-180752,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Typhoid Fever
+2026-04-28,EMP-341572,R&D,Male,Line Lead,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-28,EMP-897232,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-326798,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-28,EMP-298950,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-230388,Packaging,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-143414,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-231851,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-122231,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-808336,Quality_Control,Female,Line Lead,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-28,EMP-316252,Assembly_Line_B,Male,Operations Manager,Night Shift,Sick Leave,Gastroenteritis
+2026-04-28,EMP-763155,Quality_Control,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-602264,Assembly_Line_B,Female,Line Lead,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-28,EMP-371527,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-621981,Warehouse,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-218417,Assembly_Line_B,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-28,EMP-854489,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-303645,Quality_Control,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-732014,Packaging,Female,Shift Supervisor,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-28,EMP-202463,R&D,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-28,EMP-248544,Assembly_Line_A,Male,Tier 1 Operator,Night Shift,Sick Leave,Typhoid Fever
+2026-04-28,EMP-629735,Assembly_Line_B,Female,Operations Manager,Morning Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-175923,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Typhoid Fever
+2026-04-28,EMP-823946,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-505450,Warehouse,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-28,EMP-702818,Assembly_Line_A,Male,Shift Supervisor,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-287517,Assembly_Line_A,Male,Shift Supervisor,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-28,EMP-151670,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-28,EMP-116309,Packaging,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-223940,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-28,EMP-610884,Logistics,Female,Tier 1 Operator,Swing Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-892214,Warehouse,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-28,EMP-182278,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-157016,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-901072,Packaging,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-647087,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-28,EMP-936746,R&D,Male,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-28,EMP-839294,Quality_Control,Female,Tier 1 Operator,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-28,EMP-365881,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-28,EMP-120676,Maintenance,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-373972,Assembly_Line_A,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-222236,Logistics,Male,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-29,EMP-658614,Warehouse,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-708846,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-29,EMP-898087,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-704926,Maintenance,Female,Operations Manager,Morning Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-149705,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-184693,Logistics,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-944859,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-652239,Packaging,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-176969,Logistics,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-785726,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-235896,Warehouse,Male,Tier 1 Operator,Night Shift,Sick Leave,Gastroenteritis
+2026-04-29,EMP-739206,Logistics,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-889331,Warehouse,Female,Line Lead,Swing Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-254572,Warehouse,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-755248,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-419251,Assembly_Line_A,Male,Tier 1 Operator,Exempt/Salaried,Sick Leave,Viral Fever
+2026-04-29,EMP-770287,R&D,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-648524,Warehouse,Female,Operations Manager,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-797777,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-709942,Assembly_Line_A,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastroenteritis
+2026-04-29,EMP-787314,Logistics,Male,Tier 1 Operator,Night Shift,Sick Leave,Migraine / Vertigo
+2026-04-29,EMP-676965,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-355199,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-453972,Assembly_Line_A,Male,Line Lead,Morning Shift,Sick Leave,Migraine / Vertigo
+2026-04-29,EMP-377119,R&D,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-247317,Packaging,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-669531,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-29,EMP-351599,Assembly_Line_A,Female,Tier 1 Operator,Night Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-794359,Assembly_Line_A,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-385866,R&D,Female,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-421273,Packaging,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-29,EMP-674464,Warehouse,Female,Line Lead,Exempt/Salaried,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-838816,Assembly_Line_B,Female,Tier 1 Operator,Night Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-635099,Quality_Control,Female,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-549870,Packaging,Female,Line Lead,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-29,EMP-296046,Assembly_Line_A,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-29,EMP-970052,Maintenance,Female,Operations Manager,Night Shift,Sick Leave,Gastroenteritis
+2026-04-29,EMP-416663,Assembly_Line_B,Female,Tier 1 Operator,Morning Shift,Sick Leave,Viral Fever
+2026-04-29,EMP-981865,Quality_Control,Male,Tier 1 Operator,Swing Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-846039,Maintenance,Female,Tier 1 Operator,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-199541,R&D,Male,Tier 1 Operator,Swing Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-344644,Packaging,Female,Tier 1 Operator,Swing Shift,Sick Leave,Migraine / Vertigo
+2026-04-29,EMP-107111,Maintenance,Female,Tier 1 Operator,Swing Shift,Sick Leave,Gastroenteritis
+2026-04-29,EMP-874072,Quality_Control,Male,Shift Supervisor,Night Shift,Sick Leave,Upper Respiratory Infection (URI)
+2026-04-29,EMP-705899,Warehouse,Male,Tier 1 Operator,Morning Shift,Sick Leave,Gastritis / Dyspepsia
+2026-04-29,EMP-785017,Maintenance,Male,Line Lead,Exempt/Salaried,Sick Leave,Gastroenteritis
+2026-04-29,EMP-900138,Quality_Control,Female,Tier 1 Operator,Exempt/Salaried,Sick Leave,Migraine / Vertigo
